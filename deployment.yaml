@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: demo-app
-        image: nginx:1.21   # <-- app container image
+        image: nginx:1.25   # <-- app container image
         ports:
         - containerPort: 80
